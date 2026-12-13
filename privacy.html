@@ -1,20 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — FlashStory Chinese</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · FlashStory Chinese</title>
+  <meta name="description" content="How FlashStory Chinese handles account information, learning data, subscriptions, and contextual illustration requests.">
+  <link rel="canonical" href="https://flashstorychinese.com/privacy">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FlashStory Chinese">
+  <meta property="og:url" content="https://flashstorychinese.com/privacy">
+  <meta property="og:title" content="Privacy Policy · FlashStory Chinese">
+  <meta property="og:description" content="How FlashStory Chinese handles account information, learning data, subscriptions, and contextual illustration requests.">
+  <meta property="og:image" content="https://flashstorychinese.com/assets/brand/social.jpg">
+  <meta property="og:image:alt" content="The FlashStory Chinese reading panda">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="./"><span class="brand-mark">闪</span><span>FlashStory Chinese</span></a>
-    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/">
+      <img src="/assets/brand/app-icon.png" width="42" height="42" alt="">
+      <span>FlashStory Chinese</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#plans">Plans</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/support">Support</a>
+    </nav>
   </header>
-  <main>
+  <main id="main" class="wrap">
     <article class="legal">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: October 28, 2026</p>
+      <p class="updated">Last updated: December 13, 2026</p>
       <p>This Privacy Policy explains how FlashStory Chinese handles information when you use the app and related services.</p>
 
       <h2>Information we collect</h2>
@@ -22,7 +42,7 @@
       <ul>
         <li>Account information, such as your email address and sign-in identifiers.</li>
         <li>Learning data, such as saved vocabulary, practice history, review scheduling, and reading progress.</li>
-        <li>Subscription and entitlement information used to determine access to Premium features. Payment processing is handled by Apple and our subscription service provider; we do not receive your full payment-card details.</li>
+        <li>Subscription and entitlement information used to determine access to Premium features. Apple handles payment processing. RevenueCat helps manage subscription status and access to Premium. FlashStory Chinese does not receive your full payment card details.</li>
         <li>Technical information needed to operate, secure, diagnose, and improve the service, such as app errors, device/app information, and request logs.</li>
         <li>Content you request the service to process, including vocabulary or story context used for supported learning features.</li>
       </ul>
@@ -41,16 +61,16 @@
       </ul>
 
       <h2>Service providers</h2>
-      <p>FlashStory Chinese relies on third-party infrastructure and service providers for functions such as authentication and cloud data storage, subscriptions, app distribution, error monitoring, hosting, and AI-powered features. These providers process information only as needed to provide their services to us or as otherwise permitted by their own terms and privacy policies.</p>
+      <p>FlashStory Chinese uses Supabase for authentication, cloud data, and file storage. If you use Sign in with Apple or Google, that provider helps verify your sign-in. We use RevenueCat for subscription access, Apple for iOS app and purchase distribution, Railway for backend hosting, GitHub Pages for the website, Sentry for backend error monitoring, and OpenAI for image generation. These providers process information to provide their services and under their own terms and privacy policies.</p>
 
       <h2>AI-powered features</h2>
-      <p>Some learning features may use third-party AI services. When such a feature is used, the minimum content reasonably needed to fulfill the request may be sent to the relevant provider. Do not submit sensitive personal information through learning-content fields.</p>
+      <p>When a Practice illustration is generated, FlashStory Chinese may send OpenAI the word, its pinyin and meaning, its saved sentence, and its story title and surrounding passage. A request for a replacement illustration may also include the previous illustration. Please keep sensitive personal information out of learning-content fields.</p>
 
       <h2>Data retention</h2>
-      <p>We retain information for as long as reasonably necessary to operate the service, maintain security and legal records, and provide your account. Some locally stored app data may remain on your device until the app is removed or its data is cleared.</p>
+      <p>We retain information for as long as reasonably necessary to operate the service, maintain security and legal records, and provide your account. Some locally stored app data may remain on your device until the app is removed or its data is cleared. We keep a confirmation record of a completed deletion without a user ID or the original sign-in token so the app can confirm the result if it lost the original response.</p>
 
       <h2>Account deletion</h2>
-      <p>FlashStory Chinese provides an in-app account deletion flow. Deleting your FlashStory Chinese account removes eligible account data from our systems, subject to limited retention where required for security, fraud prevention, financial records, or legal compliance.</p>
+      <p>You can request deletion in FlashStory Chinese under Settings → Delete Account. Deleting your FlashStory Chinese account removes eligible account data from our systems, subject to limited retention where required for security, fraud prevention, financial records, or legal compliance. See the <a href="/delete-account">account deletion instructions</a>.</p>
       <div class="notice"><strong>Important:</strong> deleting your FlashStory Chinese account does not automatically cancel an App Store subscription. Subscription management and cancellation are handled through Apple.</div>
 
       <h2>Your choices</h2>
@@ -66,9 +86,26 @@
       <p>We may update this Privacy Policy as the service changes. The date at the top of this page shows the latest revision.</p>
 
       <h2>Contact</h2>
-      <p>For privacy questions or requests, please use the <a href="support.html">FlashStory Chinese Support page</a>.</p>
+      <p>For privacy questions or requests, email <a href="mailto:support@flashstorychinese.com">support@flashstorychinese.com</a>.</p>
     </article>
   </main>
-  <footer><span>© 2026 FlashStory Chinese</span><div><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <div>
+        <a class="brand" href="/">
+          <img src="/assets/brand/app-icon.png" width="42" height="42" alt="">
+          <span>FlashStory Chinese</span>
+        </a>
+        <p>© 2026 FlashStory Chinese</p>
+      </div>
+      <nav aria-label="Support and legal">
+        <a href="/support">Support</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/delete-account">Delete account</a>
+        <a href="/licenses">Licenses</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

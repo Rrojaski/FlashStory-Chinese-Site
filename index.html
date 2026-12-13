@@ -1,64 +1,161 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="FlashStory Chinese — read Chinese stories, save vocabulary, and practice what you learn." />
-  <title>FlashStory Chinese</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlashStory Chinese · Learn Chinese through stories</title>
+  <meta name="description" content="Read Chinese stories, save words in context, and remember them with illustrated spaced-repetition practice on iPhone.">
+  <link rel="canonical" href="https://flashstorychinese.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FlashStory Chinese">
+  <meta property="og:url" content="https://flashstorychinese.com/">
+  <meta property="og:title" content="Read stories. Remember words.">
+  <meta property="og:description" content="Learn Chinese through stories, illustrated vocabulary, and spaced repetition.">
+  <meta property="og:image" content="https://flashstorychinese.com/assets/brand/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FlashStory Chinese’s reading panda with a teal book beside the words Read stories. Remember words.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="FlashStory Chinese home">
-      <span class="brand-mark" aria-hidden="true">闪</span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/" aria-current="page">
+      <img src="/assets/brand/app-icon.png" width="42" height="42" alt="">
       <span>FlashStory Chinese</span>
     </a>
-    <nav aria-label="Primary">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
+    <nav aria-label="Main">
+      <a href="#how-it-works">How it works</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">FAQ</a>
+      <a href="/support">Support</a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="eyebrow">Chinese reading that turns into practice</div>
-      <h1>Read. Save. Practice.</h1>
-      <p class="lede">
-        FlashStory Chinese helps you learn through stories: read Chinese, save useful words,
-        and review them with spaced repetition.
-      </p>
-      <div class="hero-actions">
-        <a class="button primary" href="support.html">Get support</a>
-        <a class="button secondary" href="privacy.html">Privacy policy</a>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Chinese learning on iPhone</p>
+        <h1 id="hero-title">Read stories. <span>Remember words.</span></h1>
+        <p class="lede">Learn Chinese by reading stories you want to finish. Save words as you read, then remember them with illustrated Practice and spaced repetition.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+          <span class="availability">Coming to the App Store</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="/assets/brand/reading-panda.webp" width="624" height="650" alt="">
       </div>
     </section>
 
-    <section class="feature-grid" aria-label="How FlashStory works">
-      <article class="card">
-        <div class="icon" aria-hidden="true">读</div>
-        <h2>Read</h2>
-        <p>Build comprehension with Chinese stories designed for focused reading.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">词</div>
-        <h2>Save</h2>
-        <p>Keep vocabulary you encounter while reading so it stays connected to context.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">练</div>
-        <h2>Practice</h2>
-        <p>Review saved vocabulary with short, focused spaced-repetition sessions.</p>
-      </article>
+    <section class="section wrap" id="how-it-works" aria-labelledby="steps-title">
+      <div class="section-heading">
+        <h2 id="steps-title">How it works</h2>
+      </div>
+      <ol class="steps" role="list">
+        <li>
+          <h3>Read a Chinese story</h3>
+          <p>Follow the story at your own pace. Tap a sentence when you want an English translation.</p>
+        </li>
+        <li>
+          <h3>Look up and save a word</h3>
+          <p>Hold a word to see its meaning and pinyin. Save it with the sentence where you found it.</p>
+        </li>
+        <li>
+          <h3>Practice when words are due</h3>
+          <p>Recognize scenes and recall words in short sessions. Spaced repetition schedules your next review based on your answers.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="context-band" aria-labelledby="context-title">
+      <div class="context wrap">
+        <div class="context-copy">
+          <p class="eyebrow">Contextual vocabulary</p>
+          <h2 id="context-title">Remember the word by remembering the scene.</h2>
+          <p>In <cite>The Tale of Peter Rabbit</cite>, the scarecrow is there to frighten away blackbirds. The Practice image shows that moment, so the word brings the sentence back to mind.</p>
+          <blockquote class="story-quote">
+            <p lang="zh-Hans">他把它们当作<mark>稻草人</mark>，用来吓走乌鸫。</p>
+            <p>He used them as a scarecrow to frighten away the blackbirds.</p>
+          </blockquote>
+          <p>If you keep missing a word, Practice can try a different illustration for the same context.</p>
+        </div>
+        <figure class="practice-preview">
+          <img src="/assets/previews/scarecrow-practice.jpg" width="590" height="742" loading="lazy" decoding="async" alt="Practice card for 稻草人 (scarecrow), showing a scarecrow in a blue jacket, with blackbirds flying past and the original sentence below.">
+          <figcaption>Practice card from a development build</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="plans" aria-labelledby="plans-title">
+      <div class="section-heading">
+        <h2 id="plans-title">Free and Premium</h2>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Free</h3>
+          <p class="plan-lede">2 Practice sessions daily</p>
+          <ul>
+            <li>Unlimited vocabulary saving</li>
+            <li>Contextual vocabulary images</li>
+          </ul>
+        </article>
+        <article class="plan plan-premium">
+          <h3>Premium</h3>
+          <p class="plan-lede">Unlimited Practice</p>
+          <ul>
+            <li>Unlimited vocabulary saving</li>
+            <li>Contextual vocabulary images</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq wrap" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Is FlashStory free?</summary>
+          <p>Yes. The free plan includes unlimited vocabulary saving, contextual vocabulary images, and two new Practice sessions each day. Premium removes the daily session limit.</p>
+        </details>
+        <details>
+          <summary>How does Practice work?</summary>
+          <p>Practice brings back saved words when they’re due. You may match a word to a scene, recall it from a flashcard, or listen and fill in a blank. Words you find harder come back sooner.</p>
+        </details>
+        <details>
+          <summary>What are contextual vocabulary images?</summary>
+          <p>They’re illustrations based on the sentence where you saved a word. Each scene gives you a clue to the meaning you met in the story. Practice can swap in a different clue after repeated misses.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>You can read, save words, and practice as a guest. Guest vocabulary and practice progress are saved on that device. Create an account to sync eligible learning data.</p>
+        </details>
+        <details>
+          <summary>How can I manage or cancel my subscription?</summary>
+          <p>On your iPhone, open Settings, tap your name, then tap Subscriptions and choose FlashStory Chinese. <a href="https://support.apple.com/en-us/118428">See Apple’s cancellation instructions</a>.</p>
+        </details>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 FlashStory Chinese</span>
-    <div>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <div>
+        <a class="brand" href="/">
+          <img src="/assets/brand/app-icon.png" width="42" height="42" alt="">
+          <span>FlashStory Chinese</span>
+        </a>
+        <p>© 2026 FlashStory Chinese</p>
+      </div>
+      <nav aria-label="Support and legal">
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/delete-account">Delete account</a>
+        <a href="/licenses">Licenses</a>
+      </nav>
     </div>
   </footer>
 </body>
