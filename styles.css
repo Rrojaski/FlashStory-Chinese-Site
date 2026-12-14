@@ -1,8 +1,7 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   /* Core colors and system fonts follow the mobile theme. */
   --teal: #069494;
-  --coral: #ff8559;
   --bg: #fafcfd;
   --surface: #fff;
   --text: #2a2a2a;
@@ -19,25 +18,6 @@
   --notice-border: #a54622;
   --heading-font: ui-serif, Georgia, "Times New Roman", serif;
   --text-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #061b29;
-    --surface: #102632;
-    --text: #f5f5f5;
-    --muted: #bbcbd3;
-    --accent: #83dbd1;
-    --button: #087373;
-    --button-hover: #055e5e;
-    --tint: #0b2c37;
-    --tint-border: #30575c;
-    --border: #32505f;
-    --quote: #102632;
-    --mark: #f9dfab;
-    --notice: #372720;
-    --notice-border: var(--coral);
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
