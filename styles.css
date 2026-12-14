@@ -2,7 +2,6 @@
   color-scheme: only light;
   /* Core colors and system fonts follow the mobile theme. */
   --teal: #069494;
-  --bg: #fafcfd;
   --surface: #fff;
   --text: #2a2a2a;
   --muted: #4d6062;
@@ -12,7 +11,6 @@
   --tint: #eaf7f5;
   --tint-border: #bfdedb;
   --border: #d9e4e4;
-  --quote: #fff;
   --mark: #f9dfab;
   --notice: #fff4e8;
   --notice-border: #a54622;
@@ -24,7 +22,7 @@
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--surface);
   color: var(--text);
   font: 1rem/1.6 var(--text-font);
 }
@@ -234,7 +232,7 @@ nav a:hover, nav a[aria-current="page"] {
 
 .context-band {
   border-block: 1px solid var(--tint-border);
-  background: var(--tint);
+  background: var(--surface);
 }
 
 .context {
@@ -252,7 +250,7 @@ nav a:hover, nav a[aria-current="page"] {
   padding: 1.05rem 1.2rem;
   border-inline-start: 3px solid var(--teal);
   border-radius: 0 12px 12px 0;
-  background: var(--quote);
+  background: var(--tint);
 }
 
 .story-quote p:first-child { font-size: 1.25rem; font-weight: 650; line-height: 1.65; }
