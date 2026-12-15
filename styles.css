@@ -152,6 +152,15 @@ nav a:hover, nav a[aria-current="page"] {
   margin-top: 1.75rem;
 }
 
+.hero-button-chevron {
+  flex: none;
+  width: 0.65em;
+  height: 0.65em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+
 .button {
   display: inline-flex;
   justify-content: center;
