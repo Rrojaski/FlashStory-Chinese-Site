@@ -183,9 +183,6 @@ nav a:hover, nav a[aria-current="page"] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: clamp(0.65rem, 2vw, 1.25rem);
-}
-
-.hero-phones, .hero-art-caption {
   width: min(100%, 25.5rem);
   margin-inline: auto;
 }
@@ -229,18 +226,6 @@ nav a:hover, nav a[aria-current="page"] {
   border-radius: 0 2px 2px 0;
   background: #485457;
 }
-
-.hero-art-caption {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(2.5rem, 8vw, 4rem);
-  align-items: center;
-  gap: 0.65rem;
-  margin-top: 0.75rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.hero-art-caption strong { color: var(--accent); }
 
 .section { padding-block: clamp(3.2rem, 6.4vw, 5.6rem); }
 .hero + .section { border-top: 1px solid var(--border); }
